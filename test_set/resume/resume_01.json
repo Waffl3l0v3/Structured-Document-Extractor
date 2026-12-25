@@ -1,0 +1,62 @@
+{
+  "doc_type": "resume",
+  "candidate_name": "Asha Rao",
+  "email": "asha.rao@example.com",
+  "phone": "+91-9876543210",
+  "links": [
+    "https://github.com/asharao",
+    "https://linkedin.com/in/asharao"
+  ],
+  "professional_summary": "Senior ML engineer with 6 years building document AI and backend APIs.",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "PyTorch",
+    "PostgreSQL",
+    "Docker"
+  ],
+  "education": [
+    {
+      "institution": "Indian Institute of Technology Madras",
+      "degree": "B.Tech",
+      "field_of_study": "Computer Science",
+      "start_date": "2016",
+      "end_date": "2020"
+    }
+  ],
+  "work_experience": [
+    {
+      "company_name": "VectorScale AI",
+      "job_title": "Senior Machine Learning Engineer",
+      "start_date": "Jan 2023",
+      "end_date": "Present",
+      "location": "Bengaluru, India",
+      "is_current": true,
+      "description": "Architected structured document extraction pipelines processing 2M PDFs monthly."
+    },
+    {
+      "company_name": "FinPulse Labs",
+      "job_title": "Backend Engineer",
+      "start_date": "Jul 2020",
+      "end_date": "Dec 2022",
+      "location": "Hyderabad, India",
+      "is_current": false,
+      "description": "Built FastAPI microservices for invoice reconciliation."
+    }
+  ],
+  "projects": [
+    {
+      "project_name": "DocBench",
+      "description": "Open-source benchmark suite for structured OCR and LLM extraction.",
+      "technologies": [
+        "Python",
+        "Pydantic",
+        "FastAPI"
+      ],
+      "project_url": "https://github.com/asharao/docbench"
+    }
+  ],
+  "certifications": [
+    "AWS Certified Machine Learning Specialty"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "doc_type": "invoice",
+  "inv_no": "RET-309",
+  "inv_date": "2026-12-05",
+  "due_date": null,
+  "currency": "INR",
+  "seller": {
+    "name": "Urban Office Mart",
+    "address": "22 Linking Rd, Mumbai",
+    "gstin": null,
+    "email": null
+  },
+  "buyer": {
+    "name": "Karan Malhotra",
+    "address": null,
+    "gstin": null,
+    "email": null
+  },
+  "items": [
+    {
+      "description": "Ergonomic Desk Chair",
+      "quantity": 2.0,
+      "unit_price": 8500.0,
+      "tax_rate": null,
+      "amount": 17000.0
+    }
+  ],
+  "subtotal": 17000.0,
+  "discount_amount": null,
+  "shipping_amount": 500.0,
+  "tax_amount": null,
+  "total_amount": 17500.0,
+  "payment_status": "Overdue"
+}

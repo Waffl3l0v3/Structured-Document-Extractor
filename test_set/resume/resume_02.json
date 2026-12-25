@@ -1,0 +1,38 @@
+{
+  "doc_type": "resume",
+  "candidate_name": "Kabir Mehta",
+  "email": "kabir.mehta@uni.edu",
+  "phone": null,
+  "links": [
+    "https://github.com/kabirmehta"
+  ],
+  "professional_summary": null,
+  "skills": [
+    "Java",
+    "Spring Boot",
+    "SQL",
+    "Git"
+  ],
+  "education": [
+    {
+      "institution": "NIT Surathkal",
+      "degree": "B.Tech",
+      "field_of_study": "Information Technology",
+      "start_date": "2022",
+      "end_date": "Expected 2026"
+    }
+  ],
+  "work_experience": null,
+  "projects": [
+    {
+      "project_name": "Campus Transit Tracker",
+      "description": "Real-time shuttle tracking app for university students.",
+      "technologies": [
+        "Java",
+        "SQL"
+      ],
+      "project_url": null
+    }
+  ],
+  "certifications": null
+}

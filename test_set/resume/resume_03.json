@@ -1,0 +1,40 @@
+{
+  "doc_type": "resume",
+  "candidate_name": "Elena Martinez",
+  "email": "elena.m@cloudops.org",
+  "phone": "+1-415-555-0192",
+  "links": null,
+  "professional_summary": "Cloud security engineer focused on Kubernetes hardening and SOC2 automation.",
+  "skills": [
+    "Kubernetes",
+    "Terraform",
+    "Go",
+    "AWS",
+    "Linux"
+  ],
+  "education": [
+    {
+      "institution": "University of Texas at Austin",
+      "degree": "B.S.",
+      "field_of_study": "Electrical Engineering",
+      "start_date": "2015",
+      "end_date": "2019"
+    }
+  ],
+  "work_experience": [
+    {
+      "company_name": "ShieldStack",
+      "job_title": "Staff Security Engineer",
+      "start_date": "Mar 2021",
+      "end_date": "Present",
+      "location": "Remote",
+      "is_current": true,
+      "description": "Led zero-trust cluster migration across 40 production accounts."
+    }
+  ],
+  "projects": null,
+  "certifications": [
+    "CKS - Certified Kubernetes Security Specialist",
+    "CISSP"
+  ]
+}

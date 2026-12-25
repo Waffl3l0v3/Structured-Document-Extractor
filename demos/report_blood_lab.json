@@ -1,0 +1,32 @@
+{
+  "doc_type": "report",
+  "report_title": "Clinical Blood Panel Report (CBC & HbA1c)",
+  "authors": [
+    "Dr. Meera Sen, MD"
+  ],
+  "organization": "Apex Diagnostics Center",
+  "creation_date": "2026-12-19",
+  "executive_summary": "All hematology markers are normal; HbA1c indicates healthy glycemic control.",
+  "introduction": null,
+  "objectives": null,
+  "sections": [
+    {
+      "heading": "Complete Blood Count",
+      "content": "Hemoglobin: 13.8 g/dL; RBC: 4.7 M/uL; WBC: 6,400 /uL; Platelets: 230,000 /uL.",
+      "subsections": null
+    },
+    {
+      "heading": "Glycemic Panel",
+      "content": "Fasting Glucose: 91 mg/dL (Ref 70-99); HbA1c: 5.3% (Normal < 5.7%).",
+      "subsections": null
+    }
+  ],
+  "findings": [
+    "Complete blood count and glucose markers fall within standard reference ranges."
+  ],
+  "recommendations": [
+    "Continue routine annual preventive health screening."
+  ],
+  "conclusion": "Normal diagnostic blood profile with no acute abnormalities detected.",
+  "references": null
+}

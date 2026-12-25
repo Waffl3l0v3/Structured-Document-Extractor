@@ -1,0 +1,34 @@
+{
+  "doc_type": "report",
+  "report_title": "Comprehensive Blood Diagnostic Report (CBC & Lipid Panel)",
+  "authors": [
+    "Dr. Vikram Joshi, MD (Pathology)"
+  ],
+  "organization": "CityCare Diagnostics Lab",
+  "creation_date": "2026-05-08",
+  "executive_summary": "Hemoglobin and WBC are normal; LDL cholesterol is mildly elevated.",
+  "introduction": "Routine fasting venous blood analysis for patient ID PT-44821.",
+  "objectives": null,
+  "sections": [
+    {
+      "heading": "Complete Blood Count (CBC)",
+      "content": "Hemoglobin: 14.2 g/dL (Normal 13.5-17.5); WBC: 6,800 /uL; Platelets: 245,000 /uL.",
+      "subsections": null
+    },
+    {
+      "heading": "Lipid Profile",
+      "content": "Total Cholesterol: 218 mg/dL; LDL: 142 mg/dL (Borderline High); HDL: 52 mg/dL; Triglycerides: 120 mg/dL.",
+      "subsections": null
+    }
+  ],
+  "findings": [
+    "CBC parameters are within normal reference intervals.",
+    "LDL cholesterol (142 mg/dL) is above the optimal threshold of 100 mg/dL."
+  ],
+  "recommendations": [
+    "Increase dietary fiber and regular aerobic exercise.",
+    "Repeat fasting lipid panel in 6 months."
+  ],
+  "conclusion": "Overall hematologic health is normal with mild dyslipidemia requiring lifestyle follow-up.",
+  "references": null
+}

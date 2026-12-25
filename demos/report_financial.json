@@ -1,0 +1,25 @@
+{
+  "doc_type": "report",
+  "report_title": "Q4 SaaS Revenue & Margin Brief",
+  "authors": null,
+  "organization": "Horizon Finance Group",
+  "creation_date": "2026-12-15",
+  "executive_summary": "Quarterly ARR grew 21% YoY to $4.8M while gross margin expanded to 81%.",
+  "introduction": null,
+  "objectives": null,
+  "sections": [
+    {
+      "heading": "Revenue Breakdown",
+      "content": "Enterprise subscriptions contributed 72% of new bookings; self-serve grew 15%.",
+      "subsections": null
+    }
+  ],
+  "findings": [
+    "Net dollar retention reached 118% driven by API usage expansion."
+  ],
+  "recommendations": [
+    "Double down on annual enterprise contracts in Q1 2027."
+  ],
+  "conclusion": null,
+  "references": null
+}

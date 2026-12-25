@@ -1,0 +1,41 @@
+{
+  "doc_type": "report",
+  "report_title": "2026 Document AI Accuracy Benchmark",
+  "authors": [
+    "Ananya Sharma",
+    "Dev Kulkarni"
+  ],
+  "organization": "Stratos AI Lab",
+  "creation_date": "2026-12-18",
+  "executive_summary": "Schema-constrained Gemini extraction with prompt v2 achieved 95.4% accuracy across 50 test files.",
+  "introduction": "Organizations increasingly rely on multimodal LLMs to digitize invoices, resumes, and reports.",
+  "objectives": [
+    "Compare baseline zero-shot prompt v1 against rule-guided prompt v2.",
+    "Evaluate extraction resilience on rotated and noisy document scans."
+  ],
+  "sections": [
+    {
+      "heading": "Evaluation Design",
+      "content": "All documents were run at temperature 0.0 with up to 2 Pydantic self-correction retries.",
+      "subsections": [
+        {
+          "heading": "Scoring Protocol",
+          "content": "Numeric fields use 0.01 tolerance; strings use SequenceMatcher; unordered lists use Jaccard."
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "Prompt v2 reduced null-field hallucinations by 80% compared to v1.",
+    "Self-correction retries resolved 92% of malformed date errors on attempt 2."
+  ],
+  "recommendations": [
+    "Deploy prompt v2 as default for production document ingestion.",
+    "Add automatic rate-limit backoff for batch benchmarking jobs."
+  ],
+  "conclusion": "Combining Pydantic schemas with concise extraction rules delivers production-ready reliability.",
+  "references": [
+    "Pydantic v2 Validation Guide (2026)",
+    "Google GenAI Multimodal Extraction Docs"
+  ]
+}

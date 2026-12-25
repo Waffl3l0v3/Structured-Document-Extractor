@@ -1,0 +1,26 @@
+{
+  "doc_type": "invoice",
+  "inv_no": "SCAN-901",
+  "inv_date": null,
+  "due_date": "2026-01-31",
+  "currency": "USD",
+  "seller": {
+    "name": "Metro Logistics Co",
+    "address": "88 Harbor Way, Boston, MA",
+    "gstin": null,
+    "email": null
+  },
+  "buyer": {
+    "name": "Delta Imports",
+    "address": "14 Commerce Blvd, Newark, NJ",
+    "gstin": null,
+    "email": null
+  },
+  "items": null,
+  "subtotal": 3200.0,
+  "discount_amount": null,
+  "shipping_amount": 150.0,
+  "tax_amount": 0.0,
+  "total_amount": 3350.0,
+  "payment_status": "Overdue"
+}

@@ -1,0 +1,28 @@
+{
+  "doc_type": "report",
+  "report_title": "API Gateway Latency Postmortem",
+  "authors": [
+    "Elena Martinez"
+  ],
+  "organization": "Platform Reliability",
+  "creation_date": "2026-03-14",
+  "executive_summary": null,
+  "introduction": "On March 13, 2026, p99 API latency spiked to 4.2s for 18 minutes.",
+  "objectives": null,
+  "sections": [
+    {
+      "heading": "Root Cause",
+      "content": "An unindexed lookup query saturated database connections during peak traffic.",
+      "subsections": null
+    }
+  ],
+  "findings": [
+    "Connection pool reached 100% utilization within 90 seconds."
+  ],
+  "recommendations": [
+    "Add composite index on tenant_id and created_at.",
+    "Enforce query timeout of 2 seconds in staging CI."
+  ],
+  "conclusion": "Service fully recovered after rolling back the migration.",
+  "references": null
+}

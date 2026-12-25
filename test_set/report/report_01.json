@@ -1,0 +1,46 @@
+{
+  "doc_type": "report",
+  "report_title": "Q1 Structured Document Extraction Benchmark",
+  "authors": [
+    "Asha Rao",
+    "Dev Kulkarni"
+  ],
+  "organization": "VectorScale AI Research",
+  "creation_date": "2026-03-31",
+  "executive_summary": "Refined prompt v2 improved overall extraction accuracy from 78.4% to 94.1%.",
+  "introduction": "This study evaluates zero-shot vs rule-guided extraction across invoices, resumes, and reports.",
+  "objectives": [
+    "Measure field-level accuracy across PDF and image inputs.",
+    "Quantify hallucination reduction on missing optional fields."
+  ],
+  "sections": [
+    {
+      "heading": "Methodology",
+      "content": "We evaluated 18 labeled documents at temperature 0.0 with up to 2 self-correction retries.",
+      "subsections": [
+        {
+          "heading": "Scoring Metrics",
+          "content": "Numbers use 0.01 tolerance; strings use SequenceMatcher; lists use Jaccard similarity."
+        }
+      ]
+    },
+    {
+      "heading": "Results",
+      "content": "Prompt v2 eliminated currency-symbol parsing failures and reduced null hallucinations by 82%.",
+      "subsections": null
+    }
+  ],
+  "findings": [
+    "ISO date formatting rules increased date accuracy by 35%.",
+    "Anti-hallucination rules prevented fabricated GSTIN values."
+  ],
+  "recommendations": [
+    "Adopt prompt v2 as the default production template.",
+    "Add automated math cross-checks for invoice totals."
+  ],
+  "conclusion": "Explicit schema descriptors combined with rule-based prompts deliver reliable production accuracy.",
+  "references": [
+    "Pydantic v2 Documentation (2026)",
+    "Google GenAI Structured Outputs Guide"
+  ]
+}

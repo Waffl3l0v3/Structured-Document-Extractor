@@ -1,0 +1,38 @@
+{
+  "doc_type": "resume",
+  "candidate_name": "Sofia Rossi",
+  "email": null,
+  "phone": "+39-340-555-0148",
+  "links": [
+    "https://sofiarossi.studio"
+  ],
+  "professional_summary": null,
+  "skills": [
+    "Figma",
+    "Framer",
+    "Design Tokens",
+    "Accessibility"
+  ],
+  "education": [
+    {
+      "institution": "Politecnico di Milano",
+      "degree": "M.Sc.",
+      "field_of_study": "Digital & Interaction Design",
+      "start_date": "2019",
+      "end_date": "2021"
+    }
+  ],
+  "work_experience": [
+    {
+      "company_name": "Forma Labs",
+      "job_title": "Senior Product Designer",
+      "start_date": "Apr 2022",
+      "end_date": "Present",
+      "location": "Milan, Italy",
+      "is_current": true,
+      "description": "Owned multi-brand design system and enterprise onboarding UX."
+    }
+  ],
+  "projects": null,
+  "certifications": null
+}

@@ -1,0 +1,38 @@
+{
+  "doc_type": "resume",
+  "candidate_name": "Vikram Nair",
+  "email": "vikram.nair@metrics.co",
+  "phone": "+91-9000112233",
+  "links": null,
+  "professional_summary": "Business intelligence analyst specializing in SQL modeling and forecasting.",
+  "skills": [
+    "SQL",
+    "Tableau",
+    "Python",
+    "Excel"
+  ],
+  "education": [
+    {
+      "institution": "Anna University",
+      "degree": "B.Sc.",
+      "field_of_study": "Mathematics",
+      "start_date": "2017",
+      "end_date": "2020"
+    }
+  ],
+  "work_experience": [
+    {
+      "company_name": "RetailPulse",
+      "job_title": "BI Analyst",
+      "start_date": "Jan 2021",
+      "end_date": "Nov 2025",
+      "location": "Chennai, India",
+      "is_current": false,
+      "description": "Built automated inventory dashboards reducing stockouts by 18%."
+    }
+  ],
+  "projects": null,
+  "certifications": [
+    "Tableau Desktop Specialist"
+  ]
+}

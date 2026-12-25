@@ -1,0 +1,35 @@
+{
+  "doc_type": "report",
+  "report_title": "Annual Data Privacy Readiness Audit",
+  "authors": [
+    "Meera Krishnan"
+  ],
+  "organization": "Trust & Compliance Office",
+  "creation_date": "2026-04-20",
+  "executive_summary": "All core storage buckets passed encryption and retention checks.",
+  "introduction": "Annual audit reviewing PII handling across ingestion and archival pipelines.",
+  "objectives": [
+    "Verify encryption at rest.",
+    "Audit 90-day log retention compliance."
+  ],
+  "sections": [
+    {
+      "heading": "Storage Controls",
+      "content": "AES-256 encryption is active across all primary databases.",
+      "subsections": [
+        {
+          "heading": "Key Rotation",
+          "content": "KMS keys rotate automatically every 90 days."
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "One legacy staging bucket lacked lifecycle expiry rules."
+  ],
+  "recommendations": [
+    "Apply 30-day lifecycle deletion policy to staging buckets."
+  ],
+  "conclusion": "Organization meets readiness criteria pending one minor staging fix.",
+  "references": null
+}

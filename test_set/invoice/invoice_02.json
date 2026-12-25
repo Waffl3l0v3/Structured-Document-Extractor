@@ -1,0 +1,41 @@
+{
+  "doc_type": "invoice",
+  "inv_no": "US-8842",
+  "inv_date": "2026-02-03",
+  "due_date": "2026-03-05",
+  "currency": "USD",
+  "seller": {
+    "name": "Northstar Hardware & SaaS Inc.",
+    "address": "500 Market St, San Francisco, CA 94105",
+    "gstin": null,
+    "email": "ar@northstar.io"
+  },
+  "buyer": {
+    "name": "BluePeak Analytics LLC",
+    "address": "210 Congress Ave, Austin, TX 78701",
+    "gstin": null,
+    "email": "finance@bluepeak.co"
+  },
+  "items": [
+    {
+      "description": "Edge Gateway Device",
+      "quantity": 3.0,
+      "unit_price": 400.0,
+      "tax_rate": 8.25,
+      "amount": 1200.0
+    },
+    {
+      "description": "Annual Telemetry License",
+      "quantity": 1.0,
+      "unit_price": 250.5,
+      "tax_rate": 0.0,
+      "amount": 250.5
+    }
+  ],
+  "subtotal": 1450.5,
+  "discount_amount": 100.0,
+  "shipping_amount": 35.0,
+  "tax_amount": 99.0,
+  "total_amount": 1484.5,
+  "payment_status": "Unpaid"
+}

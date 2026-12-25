@@ -1,0 +1,28 @@
+{
+  "doc_type": "report",
+  "report_title": "Storage Worker Timeout Postmortem",
+  "authors": [
+    "Dev Kulkarni"
+  ],
+  "organization": "Core Infrastructure",
+  "creation_date": "2026-12-10",
+  "executive_summary": null,
+  "introduction": "Batch PDF uploads experienced elevated 504 errors for 12 minutes on Dec 9, 2026.",
+  "objectives": null,
+  "sections": [
+    {
+      "heading": "Root Cause",
+      "content": "Synchronous API calls inside an async endpoint saturated the single event loop.",
+      "subsections": null
+    }
+  ],
+  "findings": [
+    "Event loop lag exceeded 8 seconds under 20 concurrent uploads."
+  ],
+  "recommendations": [
+    "Offload blocking extraction calls with run_in_threadpool.",
+    "Enforce a 60-second upstream HTTP timeout."
+  ],
+  "conclusion": "P95 latency returned to normal immediately after moving extraction to worker threads.",
+  "references": null
+}

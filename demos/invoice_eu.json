@@ -1,0 +1,34 @@
+{
+  "doc_type": "invoice",
+  "inv_no": "EU-9921",
+  "inv_date": "2026-11-28",
+  "due_date": "2026-12-28",
+  "currency": "EUR",
+  "seller": {
+    "name": "Nordic Design Lab AB",
+    "address": "Sveavagen 12, Stockholm",
+    "gstin": "SE556123456701",
+    "email": "hello@nordiclab.se"
+  },
+  "buyer": {
+    "name": "Atelier Berlin GmbH",
+    "address": "Torstrasse 88, Berlin",
+    "gstin": "DE301234567",
+    "email": "finance@atelierberlin.de"
+  },
+  "items": [
+    {
+      "description": "UX Audit Sprint",
+      "quantity": 6.5,
+      "unit_price": 120.0,
+      "tax_rate": 19.0,
+      "amount": 780.0
+    }
+  ],
+  "subtotal": 780.0,
+  "discount_amount": null,
+  "shipping_amount": null,
+  "tax_amount": 148.2,
+  "total_amount": 928.2,
+  "payment_status": "Partially Paid"
+}

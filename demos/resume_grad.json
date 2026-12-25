@@ -1,0 +1,40 @@
+{
+  "doc_type": "resume",
+  "candidate_name": "Siddharth Iyer",
+  "email": "siddharth.iyer@campus.edu",
+  "phone": null,
+  "links": [
+    "https://github.com/sidiyer"
+  ],
+  "professional_summary": null,
+  "skills": [
+    "Python",
+    "C++",
+    "TypeScript",
+    "React",
+    "SQL"
+  ],
+  "education": [
+    {
+      "institution": "BITS Pilani",
+      "degree": "B.E.",
+      "field_of_study": "Electronics & Computer Science",
+      "start_date": "2022",
+      "end_date": "Expected 2026"
+    }
+  ],
+  "work_experience": null,
+  "projects": [
+    {
+      "project_name": "SmartLab Scheduler",
+      "description": "Web app to reserve shared university hardware benches.",
+      "technologies": [
+        "TypeScript",
+        "React",
+        "SQL"
+      ],
+      "project_url": null
+    }
+  ],
+  "certifications": null
+}

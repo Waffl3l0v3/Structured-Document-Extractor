@@ -1,0 +1,27 @@
+{
+  "doc_type": "report",
+  "report_title": "Urban Air Quality Field Study",
+  "authors": [
+    "Dr. Maya Lin",
+    "Suresh Patel",
+    "Hannah Berg"
+  ],
+  "organization": "Civic Environmental Institute",
+  "creation_date": null,
+  "executive_summary": "Low-cost PM2.5 sensors tracked rush-hour pollution spikes across 12 intersections.",
+  "introduction": null,
+  "objectives": [
+    "Validate sensor calibration against reference stations."
+  ],
+  "sections": null,
+  "findings": [
+    "PM2.5 levels peaked 40% higher near arterial bus corridors."
+  ],
+  "recommendations": [
+    "Expand electric bus deployment on Corridor B."
+  ],
+  "conclusion": "Distributed sensor grids provide actionable neighborhood-level telemetry.",
+  "references": [
+    "WHO Global Air Quality Guidelines (2021)"
+  ]
+}

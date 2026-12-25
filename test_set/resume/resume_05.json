@@ -1,0 +1,45 @@
+{
+  "doc_type": "resume",
+  "candidate_name": "Dr. Priya Nair",
+  "email": "priya.nair@research.edu",
+  "phone": null,
+  "links": [
+    "https://scholar.google.com/priyanair"
+  ],
+  "professional_summary": "NLP researcher specializing in multilingual table understanding.",
+  "skills": [
+    "Python",
+    "Transformers",
+    "LaTeX",
+    "PyTorch"
+  ],
+  "education": [
+    {
+      "institution": "IISc Bengaluru",
+      "degree": "Ph.D.",
+      "field_of_study": "Natural Language Processing",
+      "start_date": "Aug 2020",
+      "end_date": "May 2025"
+    },
+    {
+      "institution": "COEP Pune",
+      "degree": "B.Tech",
+      "field_of_study": "Computer Engineering",
+      "start_date": "2016",
+      "end_date": "2020"
+    }
+  ],
+  "work_experience": null,
+  "projects": [
+    {
+      "project_name": "IndicTableQA",
+      "description": "Dataset of 50k financial tables across 8 Indian languages.",
+      "technologies": [
+        "Python",
+        "PyTorch"
+      ],
+      "project_url": "https://github.com/priyanair/indictableqa"
+    }
+  ],
+  "certifications": null
+}

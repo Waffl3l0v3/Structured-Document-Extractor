@@ -1,0 +1,64 @@
+{
+  "doc_type": "resume",
+  "candidate_name": "Ananya Sharma",
+  "email": "ananya.sharma@example.com",
+  "phone": "+91-9845012345",
+  "links": [
+    "https://github.com/ananyasharma",
+    "https://linkedin.com/in/ananyasharma"
+  ],
+  "professional_summary": "Principal AI Engineer with 7 years of experience designing multimodal extraction and RAG systems.",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "Pydantic",
+    "PyTorch",
+    "LangGraph",
+    "PostgreSQL",
+    "Docker"
+  ],
+  "education": [
+    {
+      "institution": "IIIT Hyderabad",
+      "degree": "B.Tech",
+      "field_of_study": "Computer Science",
+      "start_date": "2015",
+      "end_date": "2019"
+    }
+  ],
+  "work_experience": [
+    {
+      "company_name": "Stratos AI",
+      "job_title": "Lead AI Engineer",
+      "start_date": "Mar 2023",
+      "end_date": "Present",
+      "location": "Bengaluru, India",
+      "is_current": true,
+      "description": "Led document intelligence platform handling 1.5M invoices and contracts per month."
+    },
+    {
+      "company_name": "PayGrid",
+      "job_title": "Software Engineer",
+      "start_date": "Jul 2019",
+      "end_date": "Feb 2023",
+      "location": "Pune, India",
+      "is_current": false,
+      "description": "Built Python reconciliation APIs and automated audit pipelines."
+    }
+  ],
+  "projects": [
+    {
+      "project_name": "SchemaGuard",
+      "description": "Self-healing Pydantic validation wrapper for LLM JSON outputs.",
+      "technologies": [
+        "Python",
+        "Pydantic",
+        "FastAPI"
+      ],
+      "project_url": "https://github.com/ananyasharma/schemaguard"
+    }
+  ],
+  "certifications": [
+    "Google Cloud Professional Machine Learning Engineer"
+  ]
+}

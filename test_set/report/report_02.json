@@ -1,0 +1,25 @@
+{
+  "doc_type": "report",
+  "report_title": "Q2 Cloud Cost Snapshot",
+  "authors": null,
+  "organization": "FinOps Team",
+  "creation_date": "2026-06-15",
+  "executive_summary": "Monthly cloud spend fell 14% after rightsizing idle GPU nodes.",
+  "introduction": null,
+  "objectives": null,
+  "sections": [
+    {
+      "heading": "Compute Spend",
+      "content": "GPU cluster costs dropped from $42,000 to $34,500 per month.",
+      "subsections": null
+    }
+  ],
+  "findings": [
+    "Idle dev clusters accounted for 22% of wasted spend."
+  ],
+  "recommendations": [
+    "Enable auto-shutdown policies at 8 PM local time."
+  ],
+  "conclusion": null,
+  "references": null
+}

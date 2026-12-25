@@ -1,0 +1,37 @@
+{
+  "doc_type": "resume",
+  "candidate_name": "Liam Chen",
+  "email": null,
+  "phone": "+44-7700-900123",
+  "links": [
+    "https://liamchen.design"
+  ],
+  "professional_summary": null,
+  "skills": [
+    "Figma",
+    "Design Systems",
+    "Prototyping"
+  ],
+  "education": [
+    {
+      "institution": "Royal College of Art",
+      "degree": "M.A.",
+      "field_of_study": "Interaction Design",
+      "start_date": "2019",
+      "end_date": "2021"
+    }
+  ],
+  "work_experience": [
+    {
+      "company_name": "Studio Forma",
+      "job_title": "Product Designer",
+      "start_date": "Jun 2021",
+      "end_date": "Dec 2025",
+      "location": "London, UK",
+      "is_current": false,
+      "description": "Designed mobile checkout flows and component tokens."
+    }
+  ],
+  "projects": null,
+  "certifications": null
+}
